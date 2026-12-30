@@ -8,7 +8,7 @@ Founder of [PAULOSA Technologies Ltd](https://v0-paulosatech.vercel.app/) — *S
 
 I design and ship Android apps and web products, with a practical interest in AI and cybersecurity. The work is aimed at useful software for education, local businesses, and secure digital services.
 
-Portfolio: [paulosamo.github.io](https://paulosamo.github.io) · [dev-portfolio-3f17.apps.grok.bot](https://dev-portfolio-3f17.apps.grok.bot)
+Portfolio: [paulosamo.vercel.app](https://paulosamo.vercel.app) · [dev-portfolio-3f17.apps.grok.bot](https://dev-portfolio-3f17.apps.grok.bot)
 
 ---
 
@@ -44,7 +44,7 @@ Portfolio: [paulosamo.github.io](https://paulosamo.github.io) · [dev-portfolio-
 
 | Project | Summary | Links |
 | --- | --- | --- |
-| **paulosamo.github.io** | Personal portfolio | [Repository](https://github.com/paulosamo/paulosamo.github.io) · [Live](https://paulosamo.github.io) |
+| **paulosamo.github.io** | Personal portfolio | [Repository](https://github.com/paulosamo/paulosamo.github.io) · [Live](https://paulosamo.vercel.app) |
 | **Med_Care** | Android healthcare app | [Repository](https://github.com/paulosamo/Med_Care) · Kotlin |
 | **lumina-homes** | Real estate site | [Repository](https://github.com/paulosamo/lumina-homes) · [Live](https://lumina-homes-beta.vercel.app) |
 | **djangoschoolms** | Django school management system | [Repository](https://github.com/paulosamo/djangoschoolms) |
@@ -74,4 +74,4 @@ Open to recruiter conversations and client work.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Paul%20Nyariki-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paul-nyariki-44a94a25b)
 [![X](https://img.shields.io/badge/X-@osamo__paul-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/osamo_paul)
 [![Instagram](https://img.shields.io/badge/Instagram-paul.osamo-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/paul.osamo)
-[![Portfolio](https://img.shields.io/badge/Portfolio-paulosamo.github.io-222222?style=flat-square&logo=githubpages&logoColor=white)](https://paulosamo.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-paulosamo.vercel.app-222222?style=flat-square&logo=vercel&logoColor=white)](https://paulosamo.vercel.app)
