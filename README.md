@@ -10,15 +10,21 @@
   <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=22&pause=1200&color=7C5CFF&center=true&vCenter=true&width=780&height=42&lines=Android+%26+Web+Developer;Cybersecurity+%26+AI;Founder%2C+PAULOSA+Technologies;Building+smart+solutions+for+education" alt="Android and Web Developer, Cybersecurity and AI, Founder of PAULOSA Technologies">
 </a>
 
-**Also known as Paul Osamo** · based in Kenya
-
-I design and ship Android apps and web products, with a practical interest in AI and cybersecurity. The work is aimed at useful software for education, local businesses, and secure digital services.
-
-Founder of [PAULOSA Technologies Ltd](https://v0-paulosatech.vercel.app/) — *Securing Kenya's Digital Future*.
-
-[Portfolio](https://paulosamo.vercel.app) · [Email](mailto:paulosamo12@gmail.com) · [LinkedIn](https://www.linkedin.com/in/paul-nyariki-44a94a25b)
-
 </div>
+
+<table>
+  <tr>
+    <td width="220" valign="middle" align="center">
+      <img src="./assets/paul-osamo-circle.png" alt="Paul Nyariki (Paul Osamo)" width="180" height="180">
+    </td>
+    <td valign="middle">
+      <p><b>Also known as Paul Osamo</b> · based in Kenya</p>
+      <p>I design and ship Android apps and web products, with a practical interest in AI and cybersecurity. The work is aimed at useful software for education, local businesses, and secure digital services.</p>
+      <p>Founder of <a href="https://v0-paulosatech.vercel.app/">PAULOSA Technologies Ltd</a> — <i>Securing Kenya's Digital Future</i>.</p>
+      <p><a href="https://paulosamo.vercel.app">Portfolio</a> · <a href="mailto:paulosamo12@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/paul-nyariki-44a94a25b">LinkedIn</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
