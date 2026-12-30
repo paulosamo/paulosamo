@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Decorative wave footer">
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2d95"/>
+      <stop offset="0.35" stop-color="#7c5cff"/>
+      <stop offset="0.7" stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#00f5a0"/>
+    </linearGradient>
+    <style>
+      .drift { animation: drift 10s ease-in-out infinite alternate; }
+      @keyframes drift {
+        from { transform: translateX(0); }
+        to { transform: translateX(-24px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .drift { animation: none; }
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="90" fill="#f6f1ff"/>
+  <g class="drift">
+    <path d="M-40 48 C 80 18, 180 78, 320 46 S 540 12, 700 50 S 940 82, 1240 40 L 1240 90 L -40 90 Z" fill="url(#wave)" opacity="0.22"/>
+    <path d="M-40 58 C 100 30, 220 82, 360 54 S 580 22, 740 58 S 980 86, 1240 50 L 1240 90 L -40 90 Z" fill="url(#wave)" opacity="0.42"/>
+    <path d="M-40 70 C 120 50, 250 86, 400 66 S 640 42, 800 70 S 1020 90, 1240 64 L 1240 90 L -40 90 Z" fill="#7c5cff" opacity="0.85"/>
+  </g>
+</svg>

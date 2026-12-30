@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220" role="img" aria-label="Private client work">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07060c"/>
+      <stop offset="1" stop-color="#141225"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2d95"/>
+      <stop offset="0.5" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#00e5ff"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .t { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="800" height="220" rx="18" fill="url(#bg)"/>
+  <circle cx="700" cy="40" r="90" fill="url(#orb)"/>
+  <circle cx="80" cy="190" r="70" fill="#ff2d95" opacity="0.18"/>
+  <text class="t" x="40" y="78" fill="#b7b0d0" font-size="14" font-weight="700" letter-spacing="2">CLIENT WORK</text>
+  <text class="t" x="40" y="122" fill="#f6f3ff" font-size="28" font-weight="800">Private builds</text>
+  <text class="t" x="40" y="158" fill="#00e5ff" font-size="16" font-weight="600">Travel booking  ·  Tournament manager</text>
+  <rect x="40" y="180" width="180" height="4" rx="2" fill="url(#shine)"/>
+</svg>

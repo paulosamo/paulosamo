@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Paul Nyariki, aka Paul Osamo</title>
+  <desc id="desc">Android and Web Developer, Cybersecurity and AI, Founder of PAULOSA Technologies</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07060c"/>
+      <stop offset="0.55" stop-color="#0e0c18"/>
+      <stop offset="1" stop-color="#141225"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2d95"/>
+      <stop offset="0.28" stop-color="#ffd166"/>
+      <stop offset="0.55" stop-color="#00e5ff"/>
+      <stop offset="0.78" stop-color="#00f5a0"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+      <animate attributeName="x1" values="0;1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;2;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff2d95"/>
+      <stop offset="0.5" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#00e5ff"/>
+    </linearGradient>
+    <radialGradient id="orbM" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ff2d95" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ff2d95" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbC" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbG" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd166" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#ffd166" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbV" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <style>
+      .name { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 800; fill: #f6f3ff; }
+      .aka { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 700; fill: #b7b0d0; }
+      .tag { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 600; fill: #00e5ff; }
+      .po { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 800; fill: #111111; }
+      .orb { animation: floaty 16s ease-in-out infinite; }
+      .orb-b { animation-delay: -6s; }
+      .orb-c { animation-delay: -10s; }
+      .orb-d { animation-delay: -3s; }
+      .pulse { animation: pulse 1.8s ease-out infinite; }
+      .bar { animation: shine 8s linear infinite; }
+      @keyframes floaty {
+        0%, 100% { transform: translate(0, 0); }
+        50% { transform: translate(28px, -22px); }
+      }
+      @keyframes pulse {
+        0% { opacity: 0.95; }
+        70% { opacity: 0.35; }
+        100% { opacity: 0.95; }
+      }
+      @keyframes shine {
+        0% { opacity: 0.75; }
+        50% { opacity: 1; }
+        100% { opacity: 0.75; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .orb, .pulse, .bar { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="0" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="300" fill="#07060c" opacity="0.15"/>
+
+  <g filter="url(#soft)">
+    <circle class="orb" cx="90" cy="70" r="92" fill="url(#orbM)"/>
+    <circle class="orb orb-b" cx="1120" cy="80" r="78" fill="url(#orbC)"/>
+    <circle class="orb orb-c" cx="980" cy="240" r="70" fill="url(#orbG)"/>
+    <circle class="orb orb-d" cx="240" cy="250" r="64" fill="url(#orbV)"/>
+  </g>
+
+  <g opacity="0.35">
+    <path d="M0 210 C 180 160, 320 250, 520 200 S 860 140, 1200 210" fill="none" stroke="#7c5cff" stroke-width="1.2"/>
+    <path d="M0 232 C 220 190, 380 270, 600 220 S 920 170, 1200 236" fill="none" stroke="#00e5ff" stroke-width="1"/>
+  </g>
+
+  <g transform="translate(72 86)">
+    <rect width="88" height="88" rx="22" fill="#07060c"/>
+    <rect x="6" y="6" width="76" height="76" rx="18" fill="url(#mark)"/>
+    <text class="po" x="44" y="56" text-anchor="middle" font-size="30">PO</text>
+  </g>
+
+  <circle class="pulse" cx="188" cy="78" r="5" fill="#00f5a0"/>
+  <text class="aka" x="202" y="83" font-size="13" letter-spacing="2.4">KENYA  ·  OPEN TO WORK</text>
+
+  <text class="name" x="188" y="148" font-size="54" letter-spacing="-1.4">Paul Nyariki</text>
+  <text class="aka" x="188" y="182" font-size="22">aka Paul Osamo</text>
+  <text class="tag" x="188" y="222" font-size="16">Android &amp; Web Developer  ·  Cybersecurity &amp; AI  ·  Founder, PAULOSA Technologies</text>
+
+  <rect class="bar" x="188" y="244" width="420" height="4" rx="2" fill="url(#shine)"/>
+</svg>
