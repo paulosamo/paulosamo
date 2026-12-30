@@ -142,18 +142,18 @@ Founder of [PAULOSA Technologies Ltd](https://v0-paulosatech.vercel.app/) — *S
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=paulosamo&show_icons=true&hide_border=true&hide_rank=true&bg_color=07060c&title_color=FF2D95&icon_color=00E5FF&text_color=F6F3FF">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=paulosamo&show_icons=true&hide_border=true&hide_rank=true&bg_color=F6F1FF&title_color=7C5CFF&icon_color=FF2D95&text_color=160E28">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=paulosamo&show_icons=true&hide_border=false&hide_rank=true&bg_color=FFFFFF&title_color=7C5CFF&icon_color=FF2D95&text_color=160E28&border_color=7C5CFF">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=paulosamo&show_icons=true&hide_border=true&hide_rank=true&bg_color=07060c&title_color=FF2D95&icon_color=00E5FF&text_color=F6F3FF" alt="Paul Osamo GitHub stats">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=paulosamo&layout=compact&hide_border=true&bg_color=07060c&title_color=FF2D95&text_color=F6F3FF">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=paulosamo&layout=compact&hide_border=true&bg_color=F6F1FF&title_color=7C5CFF&text_color=160E28">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=paulosamo&layout=compact&hide_border=false&bg_color=FFFFFF&title_color=7C5CFF&text_color=160E28&border_color=7C5CFF">
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=paulosamo&layout=compact&hide_border=true&bg_color=07060c&title_color=FF2D95&text_color=F6F3FF" alt="Paul Osamo top languages">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=paulosamo&hide_border=true&background=07060C&ring=FF2D95&fire=FFD166&currStreakLabel=00E5FF&sideLabels=F6F3FF&currStreakNum=F6F3FF&sideNums=F6F3FF&dates=B7B0D0">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=paulosamo&hide_border=true&background=F6F1FF&ring=7C5CFF&fire=FF2D95&currStreakLabel=7C5CFF&sideLabels=160E28&currStreakNum=160E28&sideNums=160E28&dates=5B5272">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=paulosamo&hide_border=false&border=7C5CFF&background=FFFFFF&ring=7C5CFF&fire=FF2D95&currStreakLabel=7C5CFF&sideLabels=160E28&currStreakNum=160E28&sideNums=160E28&dates=5B5272">
   <img src="https://streak-stats.demolab.com?user=paulosamo&hide_border=true&background=07060C&ring=FF2D95&fire=FFD166&currStreakLabel=00E5FF&sideLabels=F6F3FF&currStreakNum=F6F3FF&sideNums=F6F3FF&dates=B7B0D0" alt="Paul Osamo GitHub streak">
 </picture>
 
