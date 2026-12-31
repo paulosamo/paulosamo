@@ -21,7 +21,7 @@
       <p><b>Also known as Paul Osamo</b> · based in Kenya</p>
       <p>I design and ship Android apps and web products, with a practical interest in AI and cybersecurity. The work is aimed at useful software for education, local businesses, and secure digital services.</p>
       <p>Founder of <a href="https://v0-paulosatech.vercel.app/">PAULOSA Technologies Ltd</a> — <i>Securing Kenya's Digital Future</i>.</p>
-      <p><a href="https://paulosamo.vercel.app">Portfolio</a> · <a href="mailto:paulosamo12@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/paul-nyariki-44a94a25b">LinkedIn</a></p>
+      <p><a href="https://paulosamo.vercel.app">Portfolio</a> · <a href="mailto:paulosamo12@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/paulnyariki">LinkedIn</a></p>
     </td>
   </tr>
 </table>
@@ -175,7 +175,7 @@ Open to recruiter conversations and client work. Tell me what you need built —
 
 [![Email](https://img.shields.io/badge/Email-paulosamo12%40gmail.com-7C5CFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paulosamo12@gmail.com)
 [![X](https://img.shields.io/badge/X-@osamo__paul-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/osamo_paul)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Paul%20Nyariki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paul-nyariki-44a94a25b)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Paul%20Nyariki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulnyariki)
 [![Instagram](https://img.shields.io/badge/Instagram-paul.osamo-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/paul.osamo)
 [![Portfolio](https://img.shields.io/badge/Portfolio-paulosamo.vercel.app-FF2D95?style=for-the-badge&logo=vercel&logoColor=white)](https://paulosamo.vercel.app)
 
