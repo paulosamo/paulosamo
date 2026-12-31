@@ -179,8 +179,6 @@ Open to recruiter conversations and client work. Tell me what you need built —
 [![Instagram](https://img.shields.io/badge/Instagram-paul.osamo-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/paul.osamo)
 [![Portfolio](https://img.shields.io/badge/Portfolio-paulosamo.vercel.app-FF2D95?style=for-the-badge&logo=vercel&logoColor=white)](https://paulosamo.vercel.app)
 
-Also: [dev-portfolio-3f17.apps.grok.bot](https://dev-portfolio-3f17.apps.grok.bot)
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
